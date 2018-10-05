@@ -8,11 +8,11 @@ Initially this wiki will contain reading material to help get you started in Rus
 
 ## Learn Rust
 
-[The Rust Programming Language](https://doc.rust-lang.org/book/2018-edition/index.html)
+* [The Rust Programming Language](https://doc.rust-lang.org/book/2018-edition/index.html)
 
 ## Learn Ethereum 2.0
 
-[Ethereum 2.0 Spec - Casper and Sharding](https://github.com/ethereum/eth2.0-specs/blob/master/specs/beacon-chain.md)
+* [Ethereum 2.0 Spec - Casper and Sharding](https://github.com/ethereum/eth2.0-specs/blob/master/specs/beacon-chain.md)
 
 ### TODO
 - find resources that explain casper, sharding, beacon chain.
