@@ -10,10 +10,24 @@ Initially this wiki will contain reading material to help get you started in Rus
 
 * [The Rust Programming Language](https://doc.rust-lang.org/book/2018-edition/index.html)
 
-## Learn Ethereum 2.0
+## Learn Ethereum
 
+#### General Ethereum Resources
+* [What is Ethereum](http://ethdocs.org/en/latest/introduction/what-is-ethereum.html)
+* [Ethereum Introduction](https://github.com/ethereum/wiki/wiki/Ethereum-introduction)
+
+#### Ethereum 2.0
 * [Ethereum 2.0 Spec - Casper and Sharding](https://github.com/ethereum/eth2.0-specs/blob/master/specs/beacon-chain.md)
 
+#### Sharding
+
+* [How to Scale Ethereum: Sharding Explained](https://medium.com/prysmatic-labs/how-to-scale-ethereum-sharding-explained-ba2e283b7fce)
+
+#### Casper
+
+* [Proof of Stake - Casper FFG](https://www.youtube.com/watch?v=uQ3IqLDf-oo)
+* [Beacon Casper Chain](https://www.youtube.com/watch?v=GAywmwGToUI)
+
 ### TODO
-- find resources that explain casper, sharding, beacon chain.
+- add reading material as we discover.
 - start developing guides specific to lighthouse.
